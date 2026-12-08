@@ -1,6 +1,6 @@
-## Anderson Lima
+## 👨🏻‍🦰 Anderson Lima
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor FullStack 💻`**
 
 <!--
 **Annderson/Annderson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
