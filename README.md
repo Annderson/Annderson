@@ -1,6 +1,12 @@
-## 👨🏻‍🦰 Anderson Lima
+<h1 align="center">Welcome 👋 I'm Anderson Lima 👨🏻‍🦰</h1>
 
-**`Desenvolvedor FullStack 💻`**
+<p align="center">
+  <a href="https://www.linkedin.com/in/anderson-r-lima/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://anderson-r-limadev.vercel.app/"><img src="https://img.shields.io/badge/MY%20portfolio-208233?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://github.com/Annderson"><img src="https://img.shields.io/github/followers/Annderson?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
+</p>
+
+<h3 align="center" style="margin: 0px">Senior Software Engineer / Full Stack Developer</h3>
 
 <!--
 **Annderson/Annderson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
