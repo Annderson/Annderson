@@ -16,8 +16,8 @@
 
 <p align="center">
   <i>I’ve been a developer for a long time, having worked with React, React Native, Node, Nest, and Java, among other technologies. But early on, I also did IT support and computer maintenance—in other           words, I’ve seen a bit of everything.
-  </i>
-  <i>Fried hardware? You bet</i>
+  </i><br/>
+  <i>Fried hardware? You bet</i><br/>
   <i>A bug that no one could track down? Absolutely.</i>
 </p>
 
