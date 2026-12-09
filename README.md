@@ -12,7 +12,7 @@
   </a>
 </p>
 
-<h3 align="center" style="margin: 0px">Senior Software Engineer / Full Stack Developer</h3>
+<h3 align="center" style="margin: 0px">Senior Software Engineer / FullStack Developer</h3>
 
 <p>
   <i>I’ve been a developer for a long time, having worked with React, React Native, Node, Nest, and Java, among other technologies.</i><br/>
