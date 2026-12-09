@@ -15,8 +15,8 @@
 <h3 align="center" style="margin: 0px">Senior Software Engineer / Full Stack Developer</h3>
 
 <p align="center">
-  <i>I’ve been a developer for a long time, having worked with React, React Native, Node, Nest, and Java, among other technologies. But early on, I also did IT support and computer maintenance—in other           words, I’ve seen a bit of everything.
-  </i><br/>
+  <i>I’ve been a developer for a long time, having worked with React, React Native, Node, Nest, and Java, among other technologies.</i><br/>
+  <i>But early on, I also did IT support and computer maintenance. In other words, I’ve seen it all.</i><br/>
   <i>Fried hardware? You bet</i><br/>
   <i>A bug that no one could track down? Absolutely.</i>
 </p>
