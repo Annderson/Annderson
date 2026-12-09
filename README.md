@@ -19,14 +19,14 @@
   <i>But early on, I also did IT support and computer maintenance. In other words, I’ve seen it all.</i><br/>
   <i>Fried hardware? You bet</i><br/>
   <i>A bug that no one could track down? Absolutely.</i>
-</p>
+</p><br/>
+
 
 
 ----
 
-
 ## 🚀 Technologies I have worked with
-
+<br/>
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" />
   <img src="https://reactnative.dev/img/header_logo.svg" alt="React Native" width="40" height="40" />
@@ -37,8 +37,8 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="40" height="40" />
 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" />
-  <img src=" https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnet/dotnet-original.svg" alt="ASP.NET Core" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/c-sharp/default.svg" alt="C#" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/dotnetcore/default.svg" alt="ASP.NET Core" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40" />
 
